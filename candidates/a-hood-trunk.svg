@@ -1,0 +1,15 @@
+<svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="go-hamadryad">
+  <defs><linearGradient id="hamadryad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#EA580C"/><stop offset="1" stop-color="#7C2D12"/></linearGradient></defs>
+  <rect width="256" height="256" rx="56" fill="url(#hamadryad)"/>
+  <!-- A: the king cobra's flared hood seen from the front, two eyes, and the body
+       continuing down as a trunk that forks into the command tree, leaves as nodes. -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 36 C100 36 84 56 70 90 C62 112 90 130 128 130 C166 130 194 112 186 90 C172 56 156 36 128 36 Z"/>
+    <path d="M128 130 V166 M128 166 L78 204 M128 166 V210 M128 166 L178 204"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="108" cy="82" r="9"/><circle cx="148" cy="82" r="9"/>
+    <circle cx="78" cy="212" r="11"/><circle cx="128" cy="218" r="11"/><circle cx="178" cy="212" r="11"/>
+  </g>
+</svg>
